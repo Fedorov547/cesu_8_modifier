@@ -1,6 +1,6 @@
 [project]
 name = "cesu-8-modifier"
-version = "0.1.1"
+version = "0.1.2"
 description = "Converts CESU-8 bytes to Python strings, merging surrogate pairs into single code points."
 requires-python = ">=3.10"
 dependencies = []
